@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest & reports
+.pytest_cache/
+reports/*.html
+reports/screenshots/*.png
+
+# Environment secrets/local overrides
+.env
